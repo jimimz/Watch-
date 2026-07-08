@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #282828;
+}
+.clockContainer{
+    width: 350px;
+    height: 350px;
+    box-shadow: inset 10px 10px 15px #202020 ,
+                inset -10px -10px 15px #202020;
+    border-radius: 50%;
+    background: url(./img/clockpng.parspng.com-11.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    position: relative;
+    
+}
+
+.clockContainer::before{
+    content:"";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #747474;
+    border-radius: 50%;
+    z-index: 4;
+}
+
+.hour{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: c;
+   
+}
+.hour::before{
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 90px;
+    background-color: blue;
+    z-index: 3;
+    border-radius: 6px 6px 0 0;
+    align-items: end;
+}
+
+.mint{
+    width: 200px;
+    height: 210px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+}
+.mint::before{
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 100px;
+    background-color: pink;
+    z-index: 3;
+    border-radius: 6px 6px 0 0;
+    align-items: end;
+}
+
+.secdend{
+    width: 200px;
+    height: 220px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  
+  
+}
+.secdend::before{
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 130px;
+    background-color: greenyellow;
+    z-index: 3;
+    border-radius: 6px 6px 0 0;
+    
+}
